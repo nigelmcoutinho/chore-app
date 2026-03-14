@@ -1,0 +1,68 @@
+/* react-big-calendar base styles — must come before @tailwind directives */
+@import 'react-big-calendar/lib/css/react-big-calendar.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html, body, #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    @apply bg-gray-50 text-gray-900;
+  }
+}
+
+.rbc-calendar {
+  @apply bg-white rounded-lg;
+}
+
+.rbc-header {
+  @apply bg-gray-50 text-gray-600 font-medium text-sm py-2 border-gray-200;
+}
+
+.rbc-today {
+  @apply bg-blue-50;
+}
+
+.rbc-event {
+  @apply rounded text-xs font-medium border-0 !important;
+  padding: 2px 4px !important;
+}
+
+.rbc-event.rbc-selected {
+  @apply outline-none ring-2 ring-offset-1 ring-blue-400;
+}
+
+.rbc-show-more {
+  @apply text-blue-600 text-xs font-medium;
+}
+
+.rbc-month-view {
+  @apply border border-gray-200 rounded-lg overflow-hidden;
+}
+
+.rbc-week-view, .rbc-time-view {
+  @apply border border-gray-200 rounded-lg overflow-hidden;
+}
+
+.rbc-off-range-bg {
+  @apply bg-gray-50;
+}
+
+.rbc-day-bg + .rbc-day-bg {
+  @apply border-gray-200;
+}
+
+.rbc-month-row + .rbc-month-row {
+  @apply border-gray-200;
+}
